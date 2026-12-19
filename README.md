@@ -1,17 +1,7 @@
 # to_do_list_app
+AI Usage & Justification
+AI Tool Used: Google Gemini.
 
-A new Flutter project.
+How I Used It: I used Gemini to check my code against the assignment requirements and help fix a few missing features—such as adding the note and due date fields, setting up the /todo/new and /todo/:id routes, handling invalid task IDs, and making the Undo snackbar disappear automatically.
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Why I Used It: Using AI saved time on repetitive setup code and helped me catch small edge cases (like what happens when someone visits a URL for a task ID that doesn't exist). I reviewed, tested, and adjusted all the code myself in Chrome to make sure everything worked properly.
